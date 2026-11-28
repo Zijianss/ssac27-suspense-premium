@@ -1,0 +1,10 @@
+Table 1 (two-sided Welch on individual transactions)
+Tatum           n=4/37 pre=134.88 post=113.96 chg=-15.5% t=-3.98 p=0.0068
+SGA             n=8/13 pre=1064.75 post=1023.04 chg=-3.9% t=-0.83 p=0.4162
+Brown           n=4/18 pre=162.25 post=118.82 chg=-26.8% t=-5.04 p=0.0010
+Haliburton ECF  n=6/10 pre=382.91 post=385.90 chg=+0.8% t=0.14 p=0.8910
+
+Pooled titles (one-sided): n=12/50 t=-4.12 p=0.00014
+Day-level aggregation: days=7/28 t=-3.10 p=0.0040
+Permutation test (labels shuffled within case): obs=-12.50 p=0.0196
+Brown vs Tatum post-decline (one-sided): t=-2.79 p=0.0044

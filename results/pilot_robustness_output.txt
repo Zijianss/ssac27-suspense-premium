@@ -1,0 +1,23 @@
+Per-case % change, bootstrap 95% CI (10,000 resamples), Mann-Whitney U (two-sided)
+Tatum           chg=-15.5%  CI=[-21.1, -8.6]  MWU p=0.0186
+SGA             chg=-3.9%  CI=[-12.1, +5.5]  MWU p=0.3840
+Brown           chg=-26.8%  CI=[-34.4, -17.9]  MWU p=0.0106
+Haliburton ECF  chg=+0.8%  CI=[-8.2, +12.4]  MWU p=0.9135
+
+Pooled titles: mean diff=-12.50 pp, bootstrap 95% CI=[-18.10, -6.71]
+Pooled Mann-Whitney (one-sided) p=0.00059
+
+Leave-one-case-out (Welch, one-sided, normalized): only Tatum alone / SGA alone
+  Tatum: t=-3.98 one-sided p=0.0034
+  SGA: t=-0.83 one-sided p=0.2081
+
+Brown vs Tatum post-decline, Mann-Whitney (one-sided)
+  p=0.0036  mean Brown=-26.8%  mean Tatum=-15.5%
+
+Contrast cases (two-sided Welch)
+  Messi 2018 Prizm WC #1 (PSA 10), 2022 final: n=7/23 chg=+25.4% t=2.57 p=0.0274
+  Haliburton Silver, Finals G7 (injury confound): n=5/6 chg=-26.3% t=-5.68 p=0.0003
+
+Silver-card extension (two-sided Welch)
+  Tatum Silver: n=2/16 chg=-13.6% t=-2.35 p=0.1891
+  SGA Silver: n=2/14 chg=-1.0% t=-0.19 p=0.8637

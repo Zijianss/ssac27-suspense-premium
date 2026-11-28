@@ -1,0 +1,53 @@
+           case  year                   player                      group  n_pre  n_post  chg_pct  welch_p  mwu_p  day_chg_pct  day_p  placebo_n  placebo_p  ctrl_chg_pct  n_ctrl  abn_pct    chg7   chg21                            note
+0     kawhi2019  2019            Kawhi Leonard            Champion (FMVP)   16.0    10.0    2.945    0.528  0.937       -1.462  0.822       13.0      1.000        -1.849     1.0    4.884  -7.791   1.780                             NaN
+1    lebron2020  2020             LeBron James            Champion (FMVP)   12.0     8.0  -15.372    0.026  0.132      -14.988  0.098       45.0      0.400        -3.694     2.0  -12.126  -3.324 -19.944                             NaN
+2   giannis2021  2021    Giannis Antetokounmpo            Champion (FMVP)   14.0    34.0   43.003    0.000  0.000       35.724  0.000       45.0      0.000        11.883     2.0   27.815  40.390  40.521                             NaN
+3     curry2022  2022            Stephen Curry            Champion (FMVP)    7.0     4.0   -4.525    0.535  0.527       -4.931  0.528       17.0      0.529        -7.697     2.0    3.436     NaN  -7.962                             NaN
+4     jokic2023  2023             Nikola Jokic            Champion (FMVP)   44.0    28.0   -3.899    0.091  0.075       -5.324  0.147       45.0      0.889        -0.393     2.0   -3.520  -1.048  -6.838                             NaN
+5     brown2024  2024             Jaylen Brown            Champion (FMVP)   24.0    19.0   -7.335    0.242  0.271       -6.375  0.393       34.0      0.706         6.134     1.0  -12.691  -8.822  -4.613                             NaN
+6     tatum2024  2024             Jayson Tatum                   Champion   58.0    59.0  -23.956    0.000  0.000      -21.091  0.000       45.0      0.000         6.134     1.0  -28.351 -21.707 -25.342                             NaN
+7       sga2025  2025  Shai Gilgeous-Alexander            Champion (FMVP)   45.0    38.0  -11.110    0.003  0.006      -11.833  0.008       45.0      0.311        -0.505     2.0  -10.659  -1.798 -11.461                             NaN
+8    butler2020  2020             Jimmy Butler                  Runner-up    NaN     NaN      NaN      NaN    NaN          NaN    NaN        NaN        NaN           NaN     NaN      NaN     NaN     NaN  fewer than 3 sales in a window
+9    booker2021  2021             Devin Booker                  Runner-up   24.0    15.0  -34.256    0.000  0.000      -39.731  0.000       45.0      0.000        11.883     2.0  -41.239 -26.584 -33.719                             NaN
+10    tatum2022  2022             Jayson Tatum                  Runner-up   67.0    33.0  -26.256    0.000  0.000      -27.390  0.000       45.0      0.000        -7.697     2.0  -20.106 -22.704 -30.198                             NaN
+11   butler2023  2023             Jimmy Butler                  Runner-up   26.0    11.0  -36.410    0.000  0.000      -35.955  0.000       42.0      0.024        -0.393     2.0  -36.159 -29.206 -40.743                             NaN
+12     luka2024  2024              Luka Doncic                  Runner-up  151.0    65.0  -18.724    0.000  0.000      -17.209  0.000       41.0      0.000         6.134     1.0  -23.421  -9.135 -23.158                             NaN
+13     hali2025  2025        Tyrese Haliburton  Runner-up (injured in G7)   31.0    15.0  -46.590    0.000  0.000      -40.214  0.002       45.0      0.000        -0.505     2.0  -46.318 -12.812 -41.411                             NaN
+--- dlog
+FMVP cards                                    n=7 mean=-0.9%  t=-0.13 p=0.900  negative=5/7  Wilcoxon p=0.375
+All champion cards                            n=8 mean=-4.1%  t=-0.64 p=0.545  negative=6/8  Wilcoxon p=0.250
+Runner-up cards (no injury)                   n=4 mean=-29.2%  t=-6.17 p=0.009  negative=4/4
+--- abn_dlog
+FMVP cards                                    n=7 mean=-1.2%  t=-0.24 p=0.818  negative=4/7  Wilcoxon p=0.688
+All champion cards                            n=8 mean=-5.1%  t=-0.87 p=0.411  negative=5/8  Wilcoxon p=0.383
+Runner-up cards (no injury)                   n=4 mean=-30.8%  t=-5.03 p=0.015  negative=4/4
+   year  winner_abn  loser_abn  pair_mean
+0  2021        27.8      -41.2      -13.3
+1  2022         3.4      -20.1       -9.1
+2  2023        -3.5      -36.2      -21.5
+3  2024       -12.7      -23.4      -18.2
+pair mean -15.677152429473228 TtestResult(statistic=np.float64(-5.283043877803109), pvalue=np.float64(0.013226854047955287), df=np.int64(3)) winner-loser gap 33.512441890030175
+winner minus loser (log) 0.39485996390372735 TtestResult(statistic=np.float64(2.8237572563009667), pvalue=np.float64(0.06653155261779467), df=np.int64(3))
+
+--- implied winner probability and ex-ante expected change of the eventual winner card (symmetry assumption)
+2021 p(winner)=0.38 E[chg winner card]=-20.8% E[chg loser card]=-5.2%
+2022 p(winner)=0.59 E[chg winner card]=-7.0% E[chg loser card]=-11.1%
+2023 p(winner)=0.76 E[chg winner card]=-12.6% E[chg loser card]=-29.5%
+2024 p(winner)=0.65 E[chg winner card]=-16.6% E[chg loser card]=-19.8%
+placebo pair-mean distribution: mean +10.4%, 5th pct +3.3%, min -3.5%
+
+--- pair placebo: actual mean raw pair change -13.8%; share of 20,000 placebo draws at or below it: 0.0000; placebo draws per Finals: [45, 17, 42, 33]
+Haliburton ECF clinch, Base, days -4..-1 vs +1..+4: chg -17.9% n=13/19 Welch p=0.120
+Haliburton ECF clinch, Silver, days -4..-1 vs +1..+4: chg +13.8% n=7/7 Welch p=0.339
+
+--- Silver parallels, +/-14 days
+tatum2024 chg +16.5% n=21/12 Welch p=0.210
+sga2025 chg -27.1% n=21/5 Welch p=0.441
+tatum2022 chg -21.1% n=21/12 Welch p=0.000
+hali2025 chg -26.1% n=16/4 Welch p=0.006
+brown2024 chg -13.2% n=17/4 Welch p=0.177
+luka2024 chg -25.4% n=43/17 Welch p=0.000
+
+--- pilot pre-windows vs pre-specified windows (Base, post = days +1..+14)
+tatum2024 pilot pre-window 1 day(s): chg -12.7% (n=3/59, Welch p=0.056)
+brown2024 pilot pre-window 3 day(s): chg -21.5% (n=5/19, Welch p=0.001)
