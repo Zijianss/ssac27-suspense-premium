@@ -34,7 +34,7 @@ rows=[]
 for c,y,grp,name in CASES:
     g=df[(df.case==c)&(df.tier=='Base')]; ev=pd.Timestamp(FINALS[y]); r=dlog(g,ev)
     if not r: rows.append(dict(case=c,year=y,player=name,group=grp,note='fewer than 3 sales in a window')); continue
-    pl=[dlog(g,ev+pd.Timedelta(days=k)) for k in range(-60,-15)]; pl=np.array([x[0] for x in pl if x])
+    pl=[dlog(g,ev+pd.Timedelta(days=k)) for k in range(-60,-28)]; pl=np.array([x[0] for x in pl if x])
     cm,cn=ctrl(y); dl=daylevel(g,ev)
     rows.append(dict(case=c,year=y,player=name,group=grp,n_pre=r[1],n_post=r[2],chg_pct=pct(r[0]),welch_p=r[3],mwu_p=r[4],
         day_chg_pct=pct(dl[0]) if dl else np.nan, day_p=dl[1] if dl else np.nan,
@@ -74,7 +74,7 @@ for y,(w,l) in pairs.items():
     gw=df[(df.case==w)&(df.tier=='Base')]; gl=df[(df.case==l)&(df.tier=='Base')]; ev=pd.Timestamp(FINALS[y])
     raw_actual.append((dlog(gw,ev)[0]+dlog(gl,ev)[0])/2)
     ps=[]
-    for k in range(-60,-15):
+    for k in range(-60,-28):
         a=dlog(gw,ev+pd.Timedelta(days=k)); b=dlog(gl,ev+pd.Timedelta(days=k))
         if a and b: ps.append((a[0]+b[0])/2)
     null.append(np.array(ps))
