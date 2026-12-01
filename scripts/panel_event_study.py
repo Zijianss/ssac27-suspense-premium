@@ -96,3 +96,16 @@ for c,y,pre_days in [('tatum2024',2024,1),('brown2024',2024,3)]:
     g=df[(df.case==c)&(df.tier=='Base')]; ev=pd.Timestamp(FINALS[y]); d=(g.date-ev).dt.days
     pre=np.log(g.price_usd[(d>=-pre_days)&(d<=-1)]); post=np.log(g.price_usd[(d>=1)&(d<=14)])
     print(c,'pilot pre-window %d day(s): chg %+.1f%% (n=%d/%d, Welch p=%.3f)'%(pre_days,pct(post.mean()-pre.mean()),len(pre),len(post),stats.ttest_ind(post,pre,equal_var=False).pvalue))
+# ---- pair statistic at other windows (controls were pulled for +/-14 days only, so +/-21 is raw) ----
+print('\n--- pair statistic by window')
+for w in (7,14,21):
+    raw=[];adj=[]
+    for y,(a,b) in pairs.items():
+        ev=pd.Timestamp(FINALS[y]); ra=dlog(df[(df.case==a)&(df.tier=='Base')],ev,w); rb=dlog(df[(df.case==b)&(df.tier=='Base')],ev,w)
+        if ra and rb:
+            raw.append((y,(ra[0]+rb[0])/2))
+            if w<=14:
+                c,n=ctrl(y,w); adj.append((y,(ra[0]+rb[0])/2-c))
+    rv=[v for _,v in raw]; print('+/-%d raw:'%w,[(y,round(pct(v),1)) for y,v in raw],'mean %+.1f%% n=%d p=%.3f'%(pct(np.mean(rv)),len(rv),stats.ttest_1samp(rv,0).pvalue))
+    if adj:
+        av=[v for _,v in adj]; print('+/-%d adjusted:'%w,[(y,round(pct(v),1)) for y,v in adj],'mean %+.1f%% n=%d p=%.3f'%(pct(np.mean(av)),len(av),stats.ttest_1samp(av,0).pvalue))
