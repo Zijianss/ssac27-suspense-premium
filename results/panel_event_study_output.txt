@@ -51,3 +51,10 @@ luka2024 chg -25.4% n=43/17 Welch p=0.000
 --- pilot pre-windows vs pre-specified windows (Base, post = days +1..+14)
 tatum2024 pilot pre-window 1 day(s): chg -12.7% (n=3/59, Welch p=0.056)
 brown2024 pilot pre-window 3 day(s): chg -21.5% (n=5/19, Welch p=0.001)
+
+--- pair statistic by window
++/-7 raw: [(2021, np.float64(1.5)), (2023, np.float64(-16.3)), (2024, np.float64(-9.0))] mean -8.2% n=3 p=0.265
++/-7 adjusted: [(2021, np.float64(-6.6)), (2023, np.float64(-18.8)), (2024, np.float64(-2.5))] mean -9.6% n=3 p=0.211
++/-14 raw: [(2021, np.float64(-3.0)), (2022, np.float64(-16.1)), (2023, np.float64(-21.8)), (2024, np.float64(-13.2))] mean -13.8% n=4 p=0.045
++/-14 adjusted: [(2021, np.float64(-13.3)), (2022, np.float64(-9.1)), (2023, np.float64(-21.5)), (2024, np.float64(-18.2))] mean -15.7% n=4 p=0.013
++/-21 raw: [(2021, np.float64(-3.5)), (2022, np.float64(-19.8)), (2023, np.float64(-25.7)), (2024, np.float64(-14.4))] mean -16.2% n=4 p=0.049
