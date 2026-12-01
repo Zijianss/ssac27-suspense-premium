@@ -14,7 +14,7 @@ For the 2019–2025 NBA Finals, I compare PSA 10 Prizm card prices over the 14 d
 pip install pandas numpy scipy matplotlib
 python scripts/build_panel.py          # raw sales -> filtered analysis file
 python scripts/panel_event_study.py    # every panel statistic in the paper (Tables 2-4, Section 5)
-python scripts/make_panel_figure.py    # Figures 1 and 2 -> figures/
+python scripts/make_panel_figure.py    # Figures 1-3 -> figures/
 python scripts/statistical_tests.py    # pilot statistics (Table B1, Section 5.1)
 python scripts/robustness_extra.py     # pilot robustness, Messi and Haliburton G7 contrast cases
 ```
